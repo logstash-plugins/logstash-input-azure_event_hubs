@@ -1,3 +1,6 @@
+## 1.5.13
+  - Update Jackson to 2.21.9 [#127](https://github.com/logstash-plugins/logstash-input-azure_event_hubs/pull/127)
+
 ## 1.5.12
   - Update jackson to 2.21.8 [#126](https://github.com/logstash-plugins/logstash-input-azure_event_hubs/pull/126)
 
