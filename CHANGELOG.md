@@ -1,3 +1,6 @@
+## 1.5.15
+  - Update Guava to 33.8.0-jre
+
 ## 1.5.14
   - Update Jackson to 2.21.10 [#128](https://github.com/logstash-plugins/logstash-input-azure_event_hubs/pull/128)
 
